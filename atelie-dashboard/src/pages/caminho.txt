@@ -1,0 +1,3 @@
+npm start
+
+C:\Users\deise\projeto-base44\atelie-dashboard
